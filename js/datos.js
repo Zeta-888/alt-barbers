@@ -97,25 +97,18 @@ const PAGOS = {
 };
 
 /* ---------- Reseñas de Google ----------
-   Copiadas de Google Maps (octubre de 2026). Se muestran con el nombre y la inicial del apellido.
-   Cuando haya reseñas nuevas, se actualizan acá a mano: puntaje, cantidad y la lista. */
-/* mostrar: false oculta las reseñas. Las de abajo son de la ficha de Google del local
-   anterior (Monkey Barber, cerrado); se vuelven a mostrar cuando Alt Barbers tenga su ficha. */
+   mostrar: false oculta la sección de reseñas y los botones de Google.
+   Cuando Alt Barbers tenga su ficha en Google Maps: cargar el puntaje, la cantidad,
+   los enlaces (verEnGoogle y escribir) y algunas reseñas en "lista", y poner mostrar: true.
+   Formato de cada reseña: { nombre: "Juan P.", estrellas: 5, hace: "hace 1 mes", texto: "..." } */
 const RESENAS = {
   mostrar: false,
-  puntaje: 4.7,
-  cantidad: 21,
-  actualizado: "octubre de 2026",
-  verEnGoogle: "https://www.google.com/maps/place/?q=place_id:ChIJb-BqEE677ZUR7Nme8vOy5c4",
-  escribir: "https://search.google.com/local/writereview?placeid=ChIJb-BqEE677ZUR7Nme8vOy5c4",
-  lista: [
-    { nombre: "Cristian H.", estrellas: 5, hace: "hace 10 meses", texto: "Excelente su trabajo, chicos muchas gracias. Los felicito!" },
-    { nombre: "Nicolás A.",  estrellas: 5, hace: "hace 2 años",   texto: "Buen ambiente, los pibes buena onda, cortan el pelo de 10." },
-    { nombre: "Maxy R.",     estrellas: 5, hace: "hace 3 años",   texto: "Excelentes profesionales y muy buen ambiente 🫂" },
-    { nombre: "Emiliano S.", estrellas: 5, hace: "hace 3 años",   texto: "Muy buen trabajo y atención, buen precio 😀" },
-    { nombre: "Dino R.",     estrellas: 5, hace: "hace 2 años",   texto: "Buena atención y buenos cortes." },
-    { nombre: "Kevin R.",    estrellas: 5, hace: "hace 3 años",   texto: "Muy buena barbería, de las mejores." }
-  ]
+  puntaje: 0,
+  cantidad: 0,
+  actualizado: "",
+  verEnGoogle: "",
+  escribir: "",
+  lista: []
 };
 
 /* Lista de servicios: cada servicio es un objeto dentro del array */
