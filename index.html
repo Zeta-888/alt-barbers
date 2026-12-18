@@ -9,7 +9,7 @@
   <!-- Tipografías de Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Oswald:wght@500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Rye&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
   <!-- Hoja de estilos -->
   <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -40,20 +40,20 @@
 
     <!-- Portada -->
     <section class="hero">
-      <div class="hero-interno">
-        <img class="hero-emblema" src="img/logo/alt-barbers-emblema.svg" alt="Alt Barbers">
-        <p class="etiqueta etiqueta-centro">Est. Bahía Blanca</p>
-        <h1>Tu estilo <em>empieza</em> acá.</h1>
-        <p class="hero-bajada">Fades, color y barba de la mano de Brian Altamiranda.</p>
-        <div class="hero-botones">
-          <a href="turnos.html" class="boton">Reservar turno</a>
-          <a href="servicios.html" class="boton boton-borde">Ver servicios</a>
+      <div class="contenedor">
+        <div class="hero-interno">
+          <p class="etiqueta"><span class="estado" data-estado-local></span><span aria-hidden="true">·</span> Bahía Blanca, solo con turno</p>
+          <h1>Fades, color y barba en Bahía Blanca</h1>
+          <p class="hero-bajada">Brian Altamiranda atiende en su barbería, de a un cliente por vez y con el tiempo que lleva cada corte</p>
+          <div class="hero-botones">
+            <a href="turnos.html" class="boton">Reservar turno</a>
+            <a href="servicios.html" class="boton boton-borde">Ver servicios</a>
+          </div>
         </div>
       </div>
-      <a href="#la-casa" class="hero-scroll">Scroll</a>
     </section>
 
-    <!-- Cinta de información (se mueve sola con CSS) -->
+    <!-- Fila de horarios y servicios -->
     <div class="cinta" aria-label="Información rápida">
       <ul class="cinta-pista"><li>Mar a Vie 10:30 — 20:30</li><li>Sáb 9:00 — 20:30</li><li>Dom y Lun cerrado</li><li>Bahía Blanca</li><li>Fades</li><li>Color</li><li>Barba</li><li>Cejas</li><li>Turnos online</li></ul>
       <ul class="cinta-pista" aria-hidden="true"><li>Mar a Vie 10:30 — 20:30</li><li>Sáb 9:00 — 20:30</li><li>Dom y Lun cerrado</li><li>Bahía Blanca</li><li>Fades</li><li>Color</li><li>Barba</li><li>Cejas</li><li>Turnos online</li></ul>
@@ -83,7 +83,7 @@
         </div>
       <div class="contenedor">
         <p class="etiqueta etiqueta-centro">Alt Barbers</p>
-        <h2>Más que un <em>corte</em>.</h2>
+        <h2>Más que un <em>corte</em></h2>
         <p class="bajada">La nueva barbería de Brian Altamiranda en Bahía Blanca: oficio, buena música y atención uno a uno, con turno.</p>
       </div>
     </section>
@@ -100,7 +100,7 @@
         </figure>
         <div class="dividido-texto">
           <p class="etiqueta">La casa</p>
-          <h2>Una barbería <em>nueva</em>, con el oficio de siempre.</h2>
+          <h2>Una barbería <em>nueva</em>, con el oficio de siempre</h2>
           <p>Alt Barbers es el nuevo espacio de Brian Altamiranda en Bahía Blanca: una barbería propia, armada en su casa, para atender con tiempo y de a un cliente por vez. La idea sigue siendo la misma de siempre: que cada uno salga con un corte del que esté orgulloso.</p>
           <p>Luz de neón, buena música y atención uno a uno. Se trabaja solo con turno, así que no hay esperas: llegás, te sentás y tu corte lleva el tiempo que necesita.</p>
           <a href="nosotros.html" class="enlace-flecha">Conocé la barbería &rarr;</a>
@@ -123,7 +123,7 @@
       <div class="contenedor dividido invertido">
         <div class="dividido-texto">
           <p class="etiqueta">El barbero</p>
-          <h2>Las manos detrás del <em>oficio</em>.</h2>
+          <h2>Las manos detrás del <em>oficio</em></h2>
           <p>Brian Altamiranda es barbero especialista en <strong>color y fades</strong>. Se capacita constantemente en seminarios y también enseña: dicta cursos de peluquería y barbería básica para quienes quieren empezar en el oficio.</p>
           <ul class="lista-oficio">
             <li>Fades: high, mid, low y taper</li>
@@ -172,7 +172,7 @@
     <section class="seccion seccion-verde" id="servicios" data-menu="servicios.html">
       <div class="contenedor">
         <p class="etiqueta etiqueta-centro">Servicios</p>
-        <h2 class="centrado">El <em>menú</em> de la casa.</h2>
+        <h2 class="centrado">El <em>menú</em> de la casa</h2>
         <div id="servicios-destacados" class="grilla-servicios"></div>
       </div>
     </section>
@@ -181,7 +181,7 @@
     <section class="seccion" id="galeria" data-menu="nosotros.html#galeria">
       <div class="contenedor">
         <p class="etiqueta etiqueta-centro">El feed de la casa</p>
-        <h2 class="centrado">Cada foto, un corte <em>real</em>.</h2>
+        <h2 class="centrado">Cada foto, un corte <em>real</em></h2>
         <div class="galeria">
           <img src="img/cortes/corte-1.jpg" alt="Corte de cliente 1" loading="lazy">
           <img src="img/cortes/corte-2.jpg" alt="Corte de cliente 2" loading="lazy">
@@ -196,7 +196,7 @@
     <section class="seccion seccion-verde" id="resenas">
       <div class="contenedor">
         <p class="etiqueta etiqueta-centro">Reseñas</p>
-        <h2 class="centrado">Lo que dicen quienes pasaron por la <em>silla</em>.</h2>
+        <h2 class="centrado">Lo que dicen quienes pasaron por la <em>silla</em></h2>
         <div class="resenas-resumen">
           <span id="resenas-puntaje" class="resenas-puntaje"></span>
           <div>
@@ -217,7 +217,7 @@
       <div class="contenedor dividido">
         <div class="dividido-texto">
           <p class="etiqueta">Reservá tu turno</p>
-          <h2>Pasá por la <em>barbería</em>.</h2>
+          <h2>Pasá por la <em>barbería</em></h2>
           <p>El primer corte siempre es la mejor presentación. Atendemos solo con turno, en Bahía Blanca.</p>
           <dl class="filas-contacto">
             <div><dt>Dónde</dt><dd>Bahía Blanca · la dirección te la pasamos por WhatsApp al confirmar el turno</dd></div>
@@ -241,7 +241,7 @@
     <section class="seccion" data-menu="turnos.html">
       <div class="contenedor">
         <p class="etiqueta etiqueta-centro">Turnos online</p>
-        <h2 class="centrado">Tu turno en <em>tres</em> pasos.</h2>
+        <h2 class="centrado">Tu turno en <em>tres</em> pasos</h2>
         <ol class="pasos">
           <li><span class="paso-numero">I</span><h3>Elegí el servicio</h3><p>Corte, barba, cejas o el combo completo, con precio y duración a la vista.</p></li>
           <li><span class="paso-numero">II</span><h3>Elegí día y horario</h3><p>Solo ves los horarios libres, de martes a sábados.</p></li>
