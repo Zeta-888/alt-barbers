@@ -51,18 +51,21 @@ function mostrarHorarios() {
   lista.innerHTML = html;
 
   /* Estado actual: abierto o cerrado en este momento */
-  const estado = document.getElementById("estado-local");
-  if (estado) {
-    const ahora = new Date();
-    const minutosAhora = ahora.getHours() * 60 + ahora.getMinutes();
-    const horarioHoy = HORARIOS[hoy];
-    if (horarioHoy !== null && minutosAhora >= horarioHoy.abre && minutosAhora < horarioHoy.cierra) {
-      estado.textContent = "Abierto ahora";
-      estado.classList.add("abierto");
-    } else {
-      estado.textContent = "Cerrado ahora";
-      estado.classList.add("cerrado");
-    }
+  marcarEstadoLocal();
+}
+
+/* Estado actual: abierto o cerrado en este momento.
+   Se pinta en #estado-local (horarios) y en cualquier [data-estado-local] (portada). */
+function marcarEstadoLocal() {
+  const estados = document.querySelectorAll("#estado-local, [data-estado-local]");
+  if (estados.length === 0) return;
+  const ahora = new Date();
+  const minutosAhora = ahora.getHours() * 60 + ahora.getMinutes();
+  const horarioHoy = HORARIOS[ahora.getDay()];
+  const abierto = horarioHoy != null && minutosAhora >= horarioHoy.abre && minutosAhora < horarioHoy.cierra;
+  for (let i = 0; i < estados.length; i++) {
+    estados[i].textContent = abierto ? "Abierto ahora" : "Cerrado ahora";
+    estados[i].classList.add(abierto ? "abierto" : "cerrado");
   }
 }
 
@@ -110,7 +113,7 @@ if (formContacto) {
 
     const texto = "¡Hola Brian! Soy " + nombre + ".\nMotivo: " + motivo + "\n" + mensaje;
     const aviso = document.getElementById("aviso-contacto");
-    aviso.innerHTML = '¡Gracias, ' + nombre + '! Tu mensaje está listo. ' +
+    aviso.innerHTML = 'Gracias, ' + nombre + '. Tu mensaje está listo. ' +
       '<a href="' + enlaceWhatsapp(texto) + '" target="_blank" rel="noopener">Enviarlo por WhatsApp</a>';
     aviso.hidden = false;
   });

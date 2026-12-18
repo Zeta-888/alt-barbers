@@ -13,7 +13,7 @@
 /* Copia un texto al portapapeles y cambia el texto del botón un momento */
 function copiarTexto(texto, boton, textoOriginal) {
   function listo() {
-    boton.textContent = "¡Copiado!";
+    boton.textContent = "Copiado";
     boton.classList.add("copiado");
     setTimeout(function () {
       boton.textContent = textoOriginal;
@@ -246,7 +246,7 @@ function mostrarResultado(tirada) {
       "<p>Hoy no salió nada, pero mañana podés volver a girar.</p>";
   } else {
     resultado.innerHTML =
-      '<p class="resultado-etiqueta">¡Ganaste!</p>' +
+      '<p class="resultado-etiqueta">Ganaste</p>' +
       '<p class="resultado-titulo">' + premio.texto + "</p>" +
       '<p class="resultado-codigo">' + tirada.codigo + "</p>" +
       '<p class="resultado-hora">Girado el ' + tirada.vence + " a las " + tirada.hora + "</p>" +
